@@ -1,4 +1,4 @@
-Versions Marshmellow,23 and above need to prompt for permission for fine location to get Bluetooth scanning
+Versions Marshmellow,23 and below need to prompt for permission for fine location to get Bluetooth scanning
 
 Versions Oreo,26 and above need to request notification channel
 
