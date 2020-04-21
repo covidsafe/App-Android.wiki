@@ -4,17 +4,17 @@ The Bluetooth IDs change about once every 10 seconds.
 The phones need to be in Bluetooth contact for 30 seconds (3 different IDs) for it to count as an exposure.
 The following sequence of steps can be executed to produce an end-to-end demo of the functionality of the app:
 
-Install the app on two phones.
-Turn on location and Bluetooth. Leave them within Bluetooth range for about 30 seconds.
-On phone A, submit a infection report. On phone B, pull down to refresh. You should now observe an exposure notification.
-On phone A, pull down to refresh, observe that there are no notifications.
-On phone B, submit an infection report.
-On phone A, pull down to refresh, and observe that there is now an exposure notification.
-A few key parameters:
+* Install the app on two phones.
+* Turn on location and Bluetooth. Leave them within Bluetooth range for about 30 seconds.
+* On phone A, submit a infection report. On phone B, pull down to refresh. You should now observe an exposure notification.
+* On phone A, pull down to refresh, observe that there are no notifications.
+* On phone B, submit an infection report.
+* On phone A, pull down to refresh, and observe that there is now an exposure notification.
+* A few key parameters:
 
-NetworkConstant.java contains the base URL for the backend endpoint you would want to change this.
-Constants.java encodes
-CDCExposureTimeInMinutesDebug: indicates 30 seconds is the threshold for exposure
-UUIDGenerationIntervalInSecondsDebug: indicates how frequently Bluetooth IDs are generated
-BluetoothScanIntervalInSecondsDebug: indicates how frequently the device scans for Bluetooth IDs (should be the same as UUIDGenerationIntervalInSecondsDebug)
-DEBUG can be set to true or false. The DEBUG mode uses the aforementioned parameters, and can be used for showing a demo. When DEBUG mode is false, the above parameters are altered. For example exposure time is defined as 10 minutes and IDs are generation every 15 minutes.
+* NetworkConstant.java contains the base URL for the backend endpoint you would want to change this.
+* Constants.java encodes
+* CDCExposureTimeInMinutesDebug: indicates 30 seconds is the threshold for exposure
+* UUIDGenerationIntervalInSecondsDebug: indicates how frequently Bluetooth IDs are generated
+* BluetoothScanIntervalInSecondsDebug: indicates how frequently the device scans for Bluetooth IDs (should be the same as UUIDGenerationIntervalInSecondsDebug)
+* DEBUG can be set to true or false. The DEBUG mode uses the aforementioned parameters, and can be used for showing a demo. When DEBUG mode is false, the above parameters are altered. For example exposure time is defined as 10 minutes and IDs are generation every 15 minutes.
