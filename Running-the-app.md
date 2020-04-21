@@ -1,4 +1,4 @@
-Commit where end-to-end demo works: 7f55e5b405233620b1db0d709ba23fcd23e35e6c
+Commit where end-to-end demo definitely works using the instructions below: 7f55e5b405233620b1db0d709ba23fcd23e35e6c
 The latest version in the main branch of the repo should also work.
 
 **Notes**
