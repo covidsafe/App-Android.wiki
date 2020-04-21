@@ -10,7 +10,9 @@ The following sequence of steps can be executed to produce an end-to-end demo of
 * On phone A, pull down to refresh, observe that there are no notifications.
 * On phone B, submit an infection report.
 * On phone A, pull down to refresh, and observe that there is now an exposure notification.
-* A few key parameters:
+
+
+A few key parameters:
 
 * NetworkConstant.java contains the base URL for the backend endpoint you would want to change this.
 * Constants.java encodes
