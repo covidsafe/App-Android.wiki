@@ -23,3 +23,8 @@ The following sequence of steps can be executed to produce an end-to-end demo of
 * *UUIDGenerationIntervalInSecondsDebug* indicates how frequently Bluetooth IDs are generated
 * *BluetoothScanIntervalInSecondsDebug* indicates how frequently the device scans for Bluetooth IDs (should be the same as UUIDGenerationIntervalInSecondsDebug)
 * DEBUG can be set to true or false. The DEBUG mode uses the aforementioned parameters, and can be used for showing a demo. When DEBUG mode is false, the above parameters are altered. For example exposure time is defined as 10 minutes and IDs are generation every 15 minutes.
+
+
+Our tool sends out Bluetooth IDs that are randomized every 15 minutes like in this [video](https://www.youtube.com/watch?v=9EkTWEod3Bk) (0:33)<br/>
+
+[This video](https://www.youtube.com/watch?v=0iWl9uaQ5Ds) (0:56) demonstrates an initial prototype logging GPS and Bluetooth and sending data to a local server<br/>
