@@ -1,12 +1,11 @@
-Commit where end-to-end demo definitely works using the instructions below: 7f55e5b405233620b1db0d709ba23fcd23e35e6c
-
-The latest version in the main branch of the repo should also work.
-Make sure that in *Constants.java* *DEBUG* is true and *PUBLIC_DEMO* is false.
+Here is a [video demo](https://www.youtube.com/watch?v=9CKtu6zpkNs) of how to run our app.
 
 **Notes**
 
-The Bluetooth IDs change about once every 10 seconds.
-The phones need to be in Bluetooth contact for 30 seconds (3 different IDs) for it to count as an exposure.
+* The above demo is done in DEBUG mode. Make sure that in *Constants.java* *DEBUG* is true and *PUBLIC_DEMO* is false.
+* The Bluetooth IDs change about once every 10 seconds.
+* The phones need to be in Bluetooth contact for 30 seconds (3 different IDs) for it to count as an exposure.
+
 The following sequence of steps can be executed to produce an end-to-end demo of the functionality of the app:
 
 **Instructions**
@@ -19,13 +18,12 @@ The following sequence of steps can be executed to produce an end-to-end demo of
 
 
 **A few key parameters**
-* *NetworkConstant.java* contains the base URL for the backend endpoint you would want to change this.
-* Constants.java encodes
 * *CDCExposureTimeInMinutesDebug* indicates 30 seconds is the threshold for exposure
 * *UUIDGenerationIntervalInSecondsDebug* indicates how frequently Bluetooth IDs are generated
 * *BluetoothScanIntervalInSecondsDebug* indicates how frequently the device scans for Bluetooth IDs (should be the same as UUIDGenerationIntervalInSecondsDebug)
-* *DEBUG* can be set to true or false. The DEBUG mode uses the aforementioned parameters, and can be used for showing a demo. When *DEBUG* mode is false, the above parameters are altered. For example exposure time is defined as 10 minutes and IDs are generation every 15 minutes.
-
+* *NetworkConstant.java* contains the base URL for the backend endpoint you would want to change this.
+* Constants.java encodes
+* *DEBUG* can be set to true or false. The DEBUG mode uses the aforementioned parameters, and can be used for showing a demo. When *DEBUG* mode is false, the above parameters are altered. For example exposure time is defined as 10 minutes and IDs are generated every 15 minutes.
 
 Our tool sends out Bluetooth IDs that are randomized every 15 minutes like in this [video](https://www.youtube.com/watch?v=9EkTWEod3Bk) (0:33)<br/>
 
